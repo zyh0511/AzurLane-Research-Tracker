@@ -6,26 +6,18 @@
 5.可以从外部导入json/csv数据或导出csv;
 6.可以保存数据到“./数据/data.json”中。
 
-
 二、环境配置
-
 系统：Windows 7 SP1 / 10 / 11（32 位或 64 位均可）
-
 运行时：.NET Framework 4.x（完整版）。Windows 10 / 11 系统自带 4.8，无需额外安装；
-
 &#x20;Windows 7 需自行安装 \[.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework)
-
 其他依赖：无。
-
 权限：普通用户权限即可，无需管理员。
 
-
-
 三、如何部署
+1. 请先解压再运行，不要直接在压缩包内双击（否则进度会写到临时目录）
+2. 建议放在桌面、D 盘等可写目录，不要放在 `Program Files` 下
+3. 首次运行若出现 SmartScreen 提示，点「更多信息 → 仍要运行」即可
 
-1\. 请先解压再运行，不要直接在压缩包内双击（否则进度会写到临时目录）
-
-2\. 建议放在桌面、D 盘等可写目录，不要放在 `Program Files` 下
-
-3\. 首次运行若出现 SmartScreen 提示，点「更多信息 → 仍要运行」即可
-
+四、声明
+素材来自游戏《碧蓝航线》，下载自碧蓝航线bwiki
+链接：https://wiki.biligame.com/blhx
